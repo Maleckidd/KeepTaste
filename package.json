@@ -62,7 +62,7 @@
     "sql.js": "1.14.1"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.13",
+    "@babel/core": "^7.29.16",
     "@playwright/test": "1.65.1",
     "@stryker-mutator/core": "10.1.1",
     "@stryker-mutator/jest-runner": "10.1.1",
