@@ -1,5 +1,5 @@
 {
-  "next": 48,
+  "next": 79,
   "findings": [
     {
       "id": "F-001",
@@ -12,7 +12,7 @@
         "components/recipe/RecipeForm.tsx:479"
       ],
       "first_seen": "20261112-114007",
-      "last_seen": "20261120-235625",
+      "last_seen": "20261205-133027",
       "note": "",
       "sightings": [
         {
@@ -73,6 +73,30 @@
             "halina-zeszyt",
             "kuba-60-sekund",
             "sophie-gift-book"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P2",
+          "runs": 2,
+          "personas": [
+            "halina-przepis-od-corki",
+            "mark-sceptic-blog-link"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-133027",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P2",
+          "runs": 2,
+          "personas": [
+            "krystyna-sernik-od-corki",
+            "kuba-tanie-obiady"
           ],
           "status_before": "open"
         }
@@ -177,6 +201,15 @@
             "sophie-gift-book"
           ],
           "status_before": "open"
+        },
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
+          "status_before": "open"
         }
       ]
     },
@@ -234,6 +267,33 @@
           "personas": [
             "marta-lodowka"
           ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-133027",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
           "status_before": "open"
         }
       ]
@@ -342,6 +402,15 @@
             "marta-lodowka"
           ],
           "status_before": "open"
+        },
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
+          "status_before": "open"
         }
       ]
     },
@@ -399,6 +468,15 @@
           "runs": null,
           "personas": [],
           "status_before": "open"
+        },
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
+          "status_before": "open"
         }
       ]
     },
@@ -448,6 +526,33 @@
         },
         {
           "session": "20261120-235625",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
+          "status_before": "open"
+        },
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-133027",
           "version": "1.3.3",
           "result": "not_reproduced",
           "priority": null,
@@ -534,7 +639,7 @@
         "app/cookbook/[id].tsx:448"
       ],
       "first_seen": "20261112-160835",
-      "last_seen": "20261120-235625",
+      "last_seen": "20261203-202648",
       "note": "",
       "sightings": [
         {
@@ -581,6 +686,26 @@
             "sophie-gift-book"
           ],
           "status_before": "open"
+        },
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P2",
+          "runs": 1,
+          "personas": [
+            "marta-porzadki-backup"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
+          "status_before": "open"
         }
       ]
     },
@@ -622,7 +747,7 @@
         "app/cookbook/[id].tsx:395"
       ],
       "first_seen": "20261112-160835",
-      "last_seen": "20261120-235625",
+      "last_seen": "20261205-133027",
       "note": "",
       "sightings": [
         {
@@ -670,6 +795,42 @@
           "personas": [
             "daniel-sourdough",
             "sophie-gift-book"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P2",
+          "runs": 2,
+          "personas": [
+            "marta-porzadki-backup",
+            "zuzia-kartka-babci"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P2",
+          "runs": 2,
+          "personas": [
+            "halina-przepis-od-corki",
+            "liam-expat-to-try"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-133027",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P2",
+          "runs": 2,
+          "personas": [
+            "krystyna-sernik-od-corki",
+            "priya-floury-hands"
           ],
           "status_before": "open"
         }
@@ -729,6 +890,33 @@
           "runs": null,
           "personas": [],
           "status_before": "open"
+        },
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-133027",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
+          "status_before": "open"
         }
       ]
     },
@@ -743,7 +931,7 @@
         "components/recipe/ImportSheet.tsx:255"
       ],
       "first_seen": "20261112-160835",
-      "last_seen": "20261112-160835",
+      "last_seen": "20261203-202648",
       "note": "",
       "sightings": [
         {
@@ -754,6 +942,17 @@
           "runs": 2,
           "personas": [
             "marek-60-sekund"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": null,
+          "runs": 1,
+          "personas": [
+            "tom-skeptic-link"
           ],
           "status_before": "open"
         }
@@ -769,7 +968,7 @@
         "components/recipe/ImportSheet.tsx"
       ],
       "first_seen": "20261112-160835",
-      "last_seen": "20261120-235625",
+      "last_seen": "20261205-075004",
       "note": "",
       "sightings": [
         {
@@ -803,6 +1002,28 @@
           "runs": 2,
           "personas": [
             "kuba-60-sekund"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": null,
+          "runs": 1,
+          "personas": [
+            "tom-skeptic-link"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": null,
+          "runs": 1,
+          "personas": [
+            "halina-przepis-od-corki"
           ],
           "status_before": "open"
         }
@@ -841,6 +1062,15 @@
           "personas": [
             "sophie-gift-book"
           ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
           "status_before": "open"
         }
       ]
@@ -881,7 +1111,7 @@
         "components/recipe/RecipeForm.tsx:438"
       ],
       "first_seen": "20261112-185244",
-      "last_seen": "20261120-235625",
+      "last_seen": "20261203-202648",
       "note": "",
       "sightings": [
         {
@@ -916,6 +1146,35 @@
             "sophie-gift-book",
             "halina-zeszyt"
           ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P3",
+          "runs": 1,
+          "personas": [
+            "zuzia-kartka-babci"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-133027",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
           "status_before": "open"
         }
       ]
@@ -965,6 +1224,24 @@
           "personas": [
             "marta-lodowka"
           ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
           "status_before": "open"
         }
       ]
@@ -1125,6 +1402,33 @@
           "runs": null,
           "personas": [],
           "status_before": "open"
+        },
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-133027",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
+          "status_before": "open"
         }
       ]
     },
@@ -1178,7 +1482,7 @@
         "utils/seedData.ts"
       ],
       "first_seen": "20261114-200122",
-      "last_seen": "20261120-235625",
+      "last_seen": "20261203-202648",
       "note": "",
       "sightings": [
         {
@@ -1201,6 +1505,36 @@
           "personas": [
             "halina-zeszyt"
           ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P3",
+          "runs": 2,
+          "personas": [
+            "halina-przepis-od-corki",
+            "tom-skeptic-link"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-133027",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
           "status_before": "open"
         }
       ]
@@ -1274,6 +1608,24 @@
           "runs": null,
           "personas": [],
           "status_before": "open"
+        },
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
+          "status_before": "open"
         }
       ]
     },
@@ -1287,7 +1639,7 @@
         "components/timers/timerMarkdownRules.tsx"
       ],
       "first_seen": "20261114-200122",
-      "last_seen": "20261120-235625",
+      "last_seen": "20261205-133027",
       "note": "",
       "sightings": [
         {
@@ -1309,6 +1661,40 @@
           "runs": 2,
           "personas": [
             "daniel-sourdough"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": null,
+          "runs": 1,
+          "personas": [
+            "halina-przepis-od-corki"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": null,
+          "runs": 2,
+          "personas": [
+            "halina-przepis-od-corki",
+            "kasia-wigilia-organizacja"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-133027",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": null,
+          "runs": 1,
+          "personas": [
+            "krystyna-sernik-od-corki"
           ],
           "status_before": "open"
         }
@@ -1348,6 +1734,15 @@
             "daniel-sourdough"
           ],
           "status_before": "open"
+        },
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
+          "status_before": "open"
         }
       ]
     },
@@ -1375,6 +1770,24 @@
         },
         {
           "session": "20261120-235625",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
+          "status_before": "open"
+        },
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "not_reproduced",
+          "priority": null,
+          "runs": null,
+          "personas": [],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-075004",
           "version": "1.3.3",
           "result": "not_reproduced",
           "priority": null,
@@ -1500,7 +1913,7 @@
       "status": "open",
       "where": [],
       "first_seen": "20261114-200122",
-      "last_seen": "20261120-235625",
+      "last_seen": "20261205-075004",
       "note": "",
       "sightings": [
         {
@@ -1524,6 +1937,17 @@
             "halina-zeszyt"
           ],
           "status_before": "open"
+        },
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": null,
+          "runs": 1,
+          "personas": [
+            "zbigniew-zona-synchronizacja"
+          ],
+          "status_before": "open"
         }
       ]
     },
@@ -1538,7 +1962,7 @@
         "app/recipe/[id].tsx:339"
       ],
       "first_seen": "20261120-235625",
-      "last_seen": "20261120-235625",
+      "last_seen": "20261203-202648",
       "note": "",
       "sightings": [
         {
@@ -1549,6 +1973,17 @@
           "runs": 1,
           "personas": [
             "daniel-sourdough"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P3",
+          "runs": 1,
+          "personas": [
+            "zuzia-kartka-babci"
           ],
           "status_before": "open"
         }
@@ -1669,7 +2104,7 @@
         "components/recipe/RecipeForm.tsx:440"
       ],
       "first_seen": "20261120-235625",
-      "last_seen": "20261120-235625",
+      "last_seen": "20261205-075004",
       "note": "",
       "sightings": [
         {
@@ -1680,6 +2115,17 @@
           "runs": 1,
           "personas": [
             "daniel-sourdough"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P3",
+          "runs": 1,
+          "personas": [
+            "kasia-wigilia-organizacja"
           ],
           "status_before": "open"
         }
@@ -1695,7 +2141,7 @@
         "app/(tabs)/index.tsx"
       ],
       "first_seen": "20261120-235625",
-      "last_seen": "20261120-235625",
+      "last_seen": "20261205-133027",
       "note": "",
       "sightings": [
         {
@@ -1706,6 +2152,28 @@
           "runs": 2,
           "personas": [
             "daniel-sourdough"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": null,
+          "runs": 1,
+          "personas": [
+            "zuzia-kartka-babci"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-133027",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": null,
+          "runs": 1,
+          "personas": [
+            "priya-floury-hands"
           ],
           "status_before": "open"
         }
@@ -1833,6 +2301,949 @@
           "runs": 1,
           "personas": [
             "kuba-60-sekund"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-048",
+      "kind": "problem",
+      "title": "Import wklejonego tekstu kasuje wpisany wcześniej tytuł",
+      "priority": "P1",
+      "status": "open",
+      "where": [
+        "components/recipe/ImportSheet.tsx:287",
+        "components/recipe/ImportSheet.tsx:237",
+        "components/recipe/RecipeForm.tsx:182"
+      ],
+      "first_seen": "20261203-202648",
+      "last_seen": "20261203-202648",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Kod: applyPastedText i import z linku wysyłają title: '' i nadpisują wpisany tytuł.",
+      "sightings": [
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P1",
+          "runs": 1,
+          "personas": [
+            "halina-przepis-od-corki"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-049",
+      "kind": "problem",
+      "title": "Wklejona wiadomość z sekcjami w środku linii („Składniki: …”, „Dough: …”) trafia w całości do Przygotowania",
+      "priority": "P2",
+      "status": "open",
+      "where": [
+        "utils/recipeImport.ts:738"
+      ],
+      "first_seen": "20261203-202648",
+      "last_seen": "20261205-075004",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Kod: parsePastedRecipe na tekstach obu person daje puste Składniki, całość w Przygotowaniu.",
+      "sightings": [
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P2",
+          "runs": 1,
+          "personas": [
+            "halina-przepis-od-corki"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P2",
+          "runs": 1,
+          "personas": [
+            "liam-expat-to-try"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-050",
+      "kind": "problem",
+      "title": "Kafelki przepisów bez zdjęcia są tak wysokie jak ze zdjęciem: na ekranie mieszczą się 2–3",
+      "priority": "P2",
+      "status": "open",
+      "where": [
+        "app/cookbook/[id].tsx:109",
+        "app/cookbook/[id].tsx:633"
+      ],
+      "first_seen": "20261203-202648",
+      "last_seen": "20261205-133027",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Kod: szary zastępnik ma wysokość zdjęcia (CARD_IMAGE_HEIGHT).",
+      "sightings": [
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P2",
+          "runs": 2,
+          "personas": [
+            "marta-porzadki-backup",
+            "pawel-tata-zakupy"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-133027",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P2",
+          "runs": 1,
+          "personas": [
+            "priya-floury-hands"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-051",
+      "kind": "problem",
+      "title": "Ustawienia: „eksport to jedyny sposób” przeczy automatycznej kopii, która jest niżej, poza ekranem",
+      "priority": "P2",
+      "status": "open",
+      "where": [
+        "i18n/dictionary.ts:556",
+        "app/settings.tsx:570",
+        "app/settings.tsx:598"
+      ],
+      "first_seen": "20261203-202648",
+      "last_seen": "20261203-202648",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Kod: treść settings.noticeExport.",
+      "sightings": [
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P2",
+          "runs": 1,
+          "personas": [
+            "marta-porzadki-backup"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-052",
+      "kind": "problem",
+      "title": "Systemowy wybór folderu kopii bez wskazówki: otwiera się w zablokowanym miejscu, o ten sam folder pyta dwa razy",
+      "priority": "P2",
+      "status": "open",
+      "where": [
+        "app/settings.tsx:100",
+        "app/settings.tsx:268"
+      ],
+      "first_seen": "20261203-202648",
+      "last_seen": "20261205-133027",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Kod: dwa osobne requestDirectoryPermissionsAsync, bez wskazówki przed oknem; blokada folderów pochodzi z Androida.",
+      "sightings": [
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P2",
+          "runs": 1,
+          "personas": [
+            "marta-porzadki-backup"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P2",
+          "runs": 1,
+          "personas": [
+            "kasia-wigilia-organizacja"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-133027",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P2",
+          "runs": 1,
+          "personas": [
+            "marek-nowy-telefon"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-053",
+      "kind": "problem",
+      "title": "Wklejona lista produktów pojawia się w odwrotnej kolejności",
+      "priority": "P3",
+      "status": "open",
+      "where": [
+        "utils/shoppingList.ts:63",
+        "db/shoppingLists.ts"
+      ],
+      "first_seen": "20261203-202648",
+      "last_seen": "20261203-202648",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Kod: sortShoppingItems układa aktywne b.id - a.id, więc wklejona partia wychodzi odwrócona; SPEC: „appended after the list's existing items”.",
+      "sightings": [
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P3",
+          "runs": 1,
+          "personas": [
+            "linda-shared-shopping"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-054",
+      "kind": "problem",
+      "title": "„Send what's left (N)” niejasne, gdy nic nie odhaczono",
+      "priority": "P3",
+      "status": "open",
+      "where": [
+        "i18n/dictionary.ts:448"
+      ],
+      "first_seen": "20261203-202648",
+      "last_seen": "20261203-202648",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Kod: shopping.shareList to „Send what's left (N)” także wtedy, gdy nic nie odhaczono.",
+      "sightings": [
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P3",
+          "runs": 1,
+          "personas": [
+            "linda-shared-shopping"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-055",
+      "kind": "problem",
+      "title": "Krótkie zapytanie trafia we fragmenty słów w składnikach („Go” → „wędzonego”)",
+      "priority": "P3",
+      "status": "open",
+      "where": [
+        "utils/search.ts:91"
+      ],
+      "first_seen": "20261203-202648",
+      "last_seen": "20261203-202648",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Kod: matchRecipes dopasowuje podciąg; „Go” zwraca przepis przez „wędzonego”.",
+      "sightings": [
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P3",
+          "runs": 1,
+          "personas": [
+            "pawel-tata-zakupy"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-056",
+      "kind": "problem",
+      "title": "Pole adresu w imporcie pokazuje tylko początek linku",
+      "priority": "P3",
+      "status": "open",
+      "where": [
+        "components/recipe/ImportSheet.tsx:467"
+      ],
+      "first_seen": "20261203-202648",
+      "last_seen": "20261203-202648",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Kod: pole jednoliniowe (keyboardType url).",
+      "sightings": [
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P3",
+          "runs": 1,
+          "personas": [
+            "tom-skeptic-link"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-057",
+      "kind": "problem",
+      "title": "Słowa „URL”, „AI” i „Importuj” w oknie importu niezrozumiałe dla osoby nietechnicznej",
+      "priority": "P3",
+      "status": "open",
+      "where": [
+        "i18n/dictionary.ts:311",
+        "i18n/dictionary.ts:355"
+      ],
+      "first_seen": "20261203-202648",
+      "last_seen": "20261205-075004",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Kod: „Wklej adres URL przepisu”, „Przepisz przez AI”.",
+      "sightings": [
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P3",
+          "runs": 1,
+          "personas": [
+            "halina-przepis-od-corki"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P3",
+          "runs": 1,
+          "personas": [
+            "halina-przepis-od-corki"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-058",
+      "kind": "problem",
+      "title": "Przykłady w pustych polach formularza mylone z wpisaną treścią (szare, drobne, ze znaczkami Markdown)",
+      "priority": "P3",
+      "status": "open",
+      "where": [
+        "i18n/dictionary.ts:278",
+        "i18n/dictionary.ts:283",
+        "components/ui/Input.tsx:19"
+      ],
+      "first_seen": "20261203-202648",
+      "last_seen": "20261205-133027",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Zrzuty; przykłady w i18n zawierają „#” i „**”. Pokrewne F-041.",
+      "sightings": [
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P3",
+          "runs": 1,
+          "personas": [
+            "halina-przepis-od-corki"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P3",
+          "runs": 1,
+          "personas": [
+            "zbigniew-zona-synchronizacja"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-133027",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P3",
+          "runs": 2,
+          "personas": [
+            "krystyna-sernik-od-corki",
+            "kuba-tanie-obiady"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-059",
+      "kind": "wish",
+      "title": "Import jako pierwszy wybór po „+”: link, tekst, zdjęcie albo ręcznie",
+      "priority": null,
+      "status": "open",
+      "where": [
+        "components/recipe/RecipeForm.tsx:293"
+      ],
+      "first_seen": "20261203-202648",
+      "last_seen": "20261203-202648",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Życzenie. Wzmocnione przez zasiany S6 („Więcej”); w dwóch kolejnych sesjach wróciło razem z S6, więc tam nie liczone. Pokrewne F-045.",
+      "sightings": [
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": null,
+          "runs": 2,
+          "personas": [
+            "tom-skeptic-link",
+            "halina-przepis-od-corki"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-060",
+      "kind": "wish",
+      "title": "Zaznaczanie wielu przepisów i jedna akcja „Przenieś do książki”",
+      "priority": null,
+      "status": "open",
+      "where": [
+        "app/cookbook/[id].tsx"
+      ],
+      "first_seen": "20261203-202648",
+      "last_seen": "20261203-202648",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Życzenie. Pokrewne F-011.",
+      "sightings": [
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": null,
+          "runs": 1,
+          "personas": [
+            "marta-porzadki-backup"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-061",
+      "kind": "wish",
+      "title": "Nazwa książki na kafelku w „Wszystkie przepisy”",
+      "priority": null,
+      "status": "open",
+      "where": [
+        "app/cookbook/[id].tsx"
+      ],
+      "first_seen": "20261203-202648",
+      "last_seen": "20261203-202648",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Życzenie. Pokrewne F-017.",
+      "sightings": [
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": null,
+          "runs": 1,
+          "personas": [
+            "marta-porzadki-backup"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-062",
+      "kind": "wish",
+      "title": "„Wyślij listę” widoczne na samej liście, nie w menu ··· obok „Usuń listę”",
+      "priority": null,
+      "status": "open",
+      "where": [
+        "app/shopping/[id].tsx"
+      ],
+      "first_seen": "20261203-202648",
+      "last_seen": "20261203-202648",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Życzenie.",
+      "sightings": [
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": null,
+          "runs": 1,
+          "personas": [
+            "linda-shared-shopping"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-063",
+      "kind": "wish",
+      "title": "„Edytuj” bezpośrednio w widoku przepisu, nie tylko w menu ···",
+      "priority": null,
+      "status": "open",
+      "where": [
+        "app/recipe/[id].tsx:280"
+      ],
+      "first_seen": "20261203-202648",
+      "last_seen": "20261203-202648",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Życzenie. Kod: „Edytuj” jest tylko w menu ···.",
+      "sightings": [
+        {
+          "session": "20261203-202648",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": null,
+          "runs": 1,
+          "personas": [
+            "zuzia-kartka-babci"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-064",
+      "kind": "problem",
+      "title": "„Dodaj do listy zakupów” pod zgięciem ekranu i bez wpisu w menu ··· przepisu",
+      "priority": "P2",
+      "status": "open",
+      "where": [
+        "app/recipe/[id].tsx:435",
+        "app/recipe/[id].tsx:280"
+      ],
+      "first_seen": "20261205-075004",
+      "last_seen": "20261205-075004",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Kod: menu ··· ma Udostępnij, Do wypróbowania, Edytuj, Usuń; „Dodaj do listy” tylko w treści przepisu.",
+      "sightings": [
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P2",
+          "runs": 1,
+          "personas": [
+            "liam-expat-to-try"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-065",
+      "kind": "problem",
+      "title": "Przycisk przypięty nad klawiaturą ucieka spod palca, gdy klawiatura się chowa lub wraca („Dalej” w „Wklej produkty”, przypadkowy „Zapisz”)",
+      "priority": "P1",
+      "status": "open",
+      "where": [
+        "components/shopping/PasteListSheet.tsx:223",
+        "app/shopping/[id].tsx:485",
+        "components/recipe/RecipeForm.tsx:281"
+      ],
+      "first_seen": "20261205-075004",
+      "last_seen": "20261205-133027",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Niepotwierdzone w kodzie: 4 persony w 2 sesjach. Arkusz „Wklej produkty” ma własne marginBottom: keyboardHeight i siedzi w KeyboardAvoidingView ekranu (możliwa podwójna kompensacja). Klawiatura chowała się sama między krokami, więc możliwy udział stanowiska. Sprawdzić na urządzeniu.",
+      "sightings": [
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P1",
+          "runs": 2,
+          "personas": [
+            "zbigniew-zona-synchronizacja",
+            "ola-zakupy-z-dzieckiem"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-133027",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P1",
+          "runs": 2,
+          "personas": [
+            "sarah-saturday-market",
+            "kuba-tanie-obiady"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-066",
+      "kind": "problem",
+      "title": "Import z linku zostawia encje HTML („&amp;”) w tytule, składnikach i krokach",
+      "priority": "P3",
+      "status": "open",
+      "where": [
+        "utils/recipeImport.ts:87",
+        "utils/recipeImport.ts:197"
+      ],
+      "first_seen": "20261205-075004",
+      "last_seen": "20261205-075004",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Kod: mapRecipe nie dekoduje encji z JSON-LD (sprawdzone na przykładzie: tytuł, składniki i kroki).",
+      "sightings": [
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P3",
+          "runs": 1,
+          "personas": [
+            "mark-sceptic-blog-link"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-067",
+      "kind": "problem",
+      "title": "Dół listy zakupów zasłonięty przez otwarte pole dodawania i przycisk plus",
+      "priority": "P3",
+      "status": "open",
+      "where": [
+        "app/shopping/[id].tsx:585",
+        "app/shopping/[id].tsx:571"
+      ],
+      "first_seen": "20261205-075004",
+      "last_seen": "20261205-075004",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Zrzuty; nie sprawdzone w kodzie.",
+      "sightings": [
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P3",
+          "runs": 1,
+          "personas": [
+            "ola-zakupy-z-dzieckiem"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-068",
+      "kind": "problem",
+      "title": "Duże pola wieloliniowe w formularzu przejmują gest przewijania",
+      "priority": "P3",
+      "status": "open",
+      "where": [
+        "components/recipe/RecipeForm.tsx:443",
+        "components/recipe/RecipeForm.tsx:459"
+      ],
+      "first_seen": "20261205-075004",
+      "last_seen": "20261205-075004",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Zrzuty; nie sprawdzone w kodzie.",
+      "sightings": [
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P3",
+          "runs": 1,
+          "personas": [
+            "liam-expat-to-try"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-069",
+      "kind": "problem",
+      "title": "Po kopii zapasowej brak informacji, co i gdzie zapisano; ręczna kopia nie zmienia „Ostatnia kopia”",
+      "priority": "P3",
+      "status": "open",
+      "where": [
+        "app/settings.tsx:266",
+        "app/settings.tsx:132",
+        "i18n/dictionary.ts:588"
+      ],
+      "first_seen": "20261205-075004",
+      "last_seen": "20261205-133027",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Kod: komunikat „w wybranym folderze” bez nazwy pliku; lastExportAt zapisuje tylko kopia automatyczna.",
+      "sightings": [
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P3",
+          "runs": 1,
+          "personas": [
+            "kasia-wigilia-organizacja"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-133027",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P3",
+          "runs": 1,
+          "personas": [
+            "marek-nowy-telefon"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-070",
+      "kind": "wish",
+      "title": "Czyszczenie importowanych składników z cen i gwiazdek przypisów",
+      "priority": null,
+      "status": "open",
+      "where": [
+        "utils/recipeImport.ts"
+      ],
+      "first_seen": "20261205-075004",
+      "last_seen": "20261205-075004",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Życzenie. Tylko deterministycznie (SPEC §7).",
+      "sightings": [
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": null,
+          "runs": 1,
+          "personas": [
+            "mark-sceptic-blog-link"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-071",
+      "kind": "wish",
+      "title": "„Wklej całą listę” wyraźniejszy i widoczny już na pustej liście",
+      "priority": null,
+      "status": "open",
+      "where": [
+        "app/shopping/[id].tsx"
+      ],
+      "first_seen": "20261205-075004",
+      "last_seen": "20261205-133027",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Życzenie. Pokrewne F-005.",
+      "sightings": [
+        {
+          "session": "20261205-075004",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": null,
+          "runs": 1,
+          "personas": [
+            "ola-zakupy-z-dzieckiem"
+          ],
+          "status_before": "open"
+        },
+        {
+          "session": "20261205-133027",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": null,
+          "runs": 1,
+          "personas": [
+            "sarah-saturday-market"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-072",
+      "kind": "problem",
+      "title": "Import z linku kończy się pustym formularzem bez komunikatu",
+      "priority": "P2",
+      "status": "open",
+      "where": [
+        "components/recipe/ImportSheet.tsx:269",
+        "utils/recipeImport.ts:124"
+      ],
+      "first_seen": "20261205-133027",
+      "last_seen": "20261205-133027",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Przyczyna niepotwierdzona: adres persony zwraca dziś 404, a wtedy kod zostawia panel z komunikatem. Kod przyjmuje jednak pusty Recipe z JSON-LD jako sukces (sprawdzone). Persona dała P1, obniżone do P2.",
+      "sightings": [
+        {
+          "session": "20261205-133027",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P2",
+          "runs": 1,
+          "personas": [
+            "tomek-sceptyk-z-linkiem"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-073",
+      "kind": "problem",
+      "title": "Notatka po ugotowaniu wymaga otwarcia edycji i przewinięcia całego formularza",
+      "priority": "P2",
+      "status": "open",
+      "where": [
+        "components/recipe/RecipeForm.tsx:465",
+        "app/recipe/[id].tsx:461"
+      ],
+      "first_seen": "20261205-133027",
+      "last_seen": "20261205-133027",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Zrzuty; widok przepisu nie ma akcji notatki.",
+      "sightings": [
+        {
+          "session": "20261205-133027",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P2",
+          "runs": 1,
+          "personas": [
+            "priya-floury-hands"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-074",
+      "kind": "problem",
+      "title": "Automatyczna kopia domyślnie trzyma 1 wersję, a SPEC mówi 2",
+      "priority": "P2",
+      "status": "open",
+      "where": [
+        "utils/backupAuto.ts:5",
+        "SPEC.md:859"
+      ],
+      "first_seen": "20261205-133027",
+      "last_seen": "20261205-133027",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Kod: AUTO_BACKUP_KEEP_DEFAULT = 1, SPEC §5.17: backup_keep default 2.",
+      "sightings": [
+        {
+          "session": "20261205-133027",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P2",
+          "runs": 1,
+          "personas": [
+            "marek-nowy-telefon"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-075",
+      "kind": "problem",
+      "title": "Data ostatniej kopii w formacie urządzenia zamiast języka aplikacji; „1 najnowszych” bez odmiany",
+      "priority": "P3",
+      "status": "open",
+      "where": [
+        "app/settings.tsx:151",
+        "i18n/dictionary.ts:690"
+      ],
+      "first_seen": "20261205-133027",
+      "last_seen": "20261205-133027",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Kod: toLocaleDateString() bierze język urządzenia; „{count} najnowszych” bez pluralPl.",
+      "sightings": [
+        {
+          "session": "20261205-133027",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P3",
+          "runs": 1,
+          "personas": [
+            "marek-nowy-telefon"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-076",
+      "kind": "problem",
+      "title": "Linia „Spód:” w składnikach traktowana jak produkt do odhaczenia",
+      "priority": "P3",
+      "status": "open",
+      "where": [
+        "utils/ingredients.ts:30"
+      ],
+      "first_seen": "20261205-133027",
+      "last_seen": "20261205-133027",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Kod: parseIngredientLines uznaje za nagłówek tylko linię z „#”.",
+      "sightings": [
+        {
+          "session": "20261205-133027",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": "P3",
+          "runs": 1,
+          "personas": [
+            "krystyna-sernik-od-corki"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-077",
+      "kind": "wish",
+      "title": "Podgląd zawartości kopii (ile przepisów, zdjęć) bez przywracania",
+      "priority": null,
+      "status": "open",
+      "where": [
+        "app/settings.tsx"
+      ],
+      "first_seen": "20261205-133027",
+      "last_seen": "20261205-133027",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Życzenie.",
+      "sightings": [
+        {
+          "session": "20261205-133027",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": null,
+          "runs": 1,
+          "personas": [
+            "marek-nowy-telefon"
+          ],
+          "status_before": "open"
+        }
+      ]
+    },
+    {
+      "id": "F-078",
+      "kind": "wish",
+      "title": "Instrukcja przeniesienia kopii na nowy telefon",
+      "priority": null,
+      "status": "open",
+      "where": [
+        "app/settings.tsx"
+      ],
+      "first_seen": "20261205-133027",
+      "last_seen": "20261205-133027",
+      "note": "Sesja kalibracyjna (build z zasianymi S1–S6), sprawdzone na main d24bceb. Życzenie.",
+      "sightings": [
+        {
+          "session": "20261205-133027",
+          "version": "1.3.3",
+          "result": "reproduced",
+          "priority": null,
+          "runs": 1,
+          "personas": [
+            "marek-nowy-telefon"
           ],
           "status_before": "open"
         }
