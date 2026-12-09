@@ -26,6 +26,8 @@
     // Build tooling only — never shipped in the app bundle.
     "GHSA-5p2g-fcmc-qvqq", // image-size via metro: JXL/HEIF parser loop (high)
     "GHSA-w3rx-r6r6-pgpr", // image-size via metro: ICNS parser loop (high)
-    "GHSA-g3hv-75wg-m249"  // minimatch via eslint/jest/@expo/fingerprint (moderate)
+    "GHSA-g3hv-75wg-m249", // minimatch via eslint/jest/@expo/fingerprint (moderate)
+    "GHSA-c859-jr93-m5j4", // minimatch 10 via Stryker/@expo/fingerprint: escape() mismatch (moderate)
+    "GHSA-c6wh-w8c3-cv3g"  // glob 7 via Jest: absolute ignore bypassed when cwd has braces (moderate)
   ]
 }
