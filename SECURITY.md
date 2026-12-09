@@ -129,9 +129,13 @@ which renders recipe ingredients and instructions.
 |---|---|---|
 | image-size 1.x | GHSA-5p2g-fcmc-qvqq, GHSA-w3rx-r6r6-pgpr (high, parser loops) | Metro (the bundler). It only reads this repo's own image assets. |
 | minimatch 3–10 | GHSA-g3hv-75wg-m249 (moderate, glob amplification) | ESLint, Jest, `@expo/fingerprint`. Globs come from this repo's config. |
+| minimatch 10 | GHSA-c859-jr93-m5j4 (moderate, `escape()` output matches more or less than the input) | Stryker, `@expo/fingerprint`. Patched only in minimatch 11, a major neither of them accepts. |
+| glob 7 | GHSA-c6wh-w8c3-cv3g (moderate, absolute `ignore` bypassed when the cwd path contains braces) | Jest. Patched only in glob 14, and no Jest release leaves the vulnerable range. |
 
-Exploiting either would need an attacker-controlled glob or image inside the
-build, which already means a compromised repository.
+Exploiting any of them would need an attacker-controlled glob, path or image
+inside the build, which already means a compromised repository. The last two
+were added on 2026-12-09, after `npm update` of cross-spawn, ws, terser and
+node-forge cleared the advisories that did have a non-breaking fix.
 
 ### Review
 
